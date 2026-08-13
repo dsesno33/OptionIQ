@@ -1,37 +1,74 @@
- <h1>OptionIQ SMS Alerts</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OptionIQ SMS Alerts</title>
+</head>
 
-<p>
-  Sign up to receive OptionIQ trading and account-related SMS alerts.
-</p>
+<body>
 
-<form>
-  <label for="phone">Mobile phone number</label><br>
-  <input
-    type="tel"
-    id="phone"
-    name="phone"
-    placeholder="+1 555 555 5555"
-    required
-  >
+  <h1>OptionIQ SMS Alerts</h1>
 
-  <br><br>
+  <p>
+    OptionIQ users may optionally sign up to receive trading
+    and account-related SMS alerts.
+  </p>
 
-  <label>
-    <input type="checkbox" name="sms_consent" required>
-    I agree to receive recurring SMS messages from OptionIQ,
-    including trading alerts and account-related notifications,
-    at the mobile number provided. Message frequency varies.
-    Message and data rates may apply. Reply STOP to unsubscribe
-    or HELP for help. Consent is not a condition of purchase.
-  </label>
+  <form>
 
-  <br><br>
+    <label for="phone">
+      Mobile phone number (optional)
+    </label>
+    <br>
 
-  <button type="submit">Sign Up for SMS Alerts</button>
-</form>
+    <input
+      type="tel"
+      id="phone"
+      name="phone"
+      placeholder="+1 555 555 5555"
+    >
 
-<p>
-  <a href="privacy.html">Privacy Policy</a>
-  |
-  <a href="terms.html">SMS Terms & Conditions</a>
-</p>
+    <br><br>
+
+    <label>
+      <input
+        type="checkbox"
+        id="sms_consent"
+        name="sms_consent"
+      >
+
+      I would like to receive recurring SMS messages from OptionIQ,
+      including trading alerts and account-related notifications,
+      at the mobile number provided.
+      Message frequency varies.
+      Message and data rates may apply.
+      Reply STOP to unsubscribe or HELP for help.
+    </label>
+
+    <p>
+      <strong>
+        SMS alerts are optional and are not required to use OptionIQ,
+        create an account, access services, or complete any transaction.
+      </strong>
+    </p>
+
+    <button type="submit">
+      Save SMS Preference
+    </button>
+
+  </form>
+
+  <p>
+    You may use OptionIQ without providing a mobile phone number
+    or opting in to SMS messaging.
+  </p>
+
+  <p>
+    <a href="privacy.html">Privacy Policy</a>
+    |
+    <a href="terms.html">SMS Terms &amp; Conditions</a>
+  </p>
+
+</body>
+</html>
